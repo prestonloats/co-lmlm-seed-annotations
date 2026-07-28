@@ -1,0 +1,4 @@
+# decompressed outputs (regenerate with decompress.py); keep only the .zst in the repo
+*.jsonl
+!*.jsonl.zst
+__pycache__/
